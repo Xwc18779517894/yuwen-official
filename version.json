@@ -1,0 +1,13 @@
+{
+  "latestVersion": "1.2.0",
+  "latestVersionCode": 3,
+  "minimumVersionCode": 2,
+  "title": "把接下来的日子安排清楚",
+  "notes": [
+    "待办支持今天、明天和任意具体日期",
+    "新增关于余温、作者身份与交流群",
+    "加入轻量版本检查，为后续更新做好准备"
+  ],
+  "publishedAt": "2026-08-20",
+  "critical": false
+}
