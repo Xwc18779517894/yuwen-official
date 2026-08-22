@@ -1,13 +1,14 @@
 {
-  "latestVersion": "1.2.0",
-  "latestVersionCode": 3,
-  "minimumVersionCode": 2,
-  "title": "把接下来的日子安排清楚",
+  "latestVersion": "1.3.0",
+  "latestVersionCode": 4,
+  "minimumVersionCode": 3,
+  "title": "让记录更自由，也让余温走得更远",
   "notes": [
-    "待办支持今天、明天和任意具体日期",
-    "新增关于余温、作者身份与交流群",
-    "加入轻量版本检查，为后续更新做好准备"
+    "生活胶卷支持删除片刻，并加入二次确认",
+    "用余温自己的月历面板替换安卓系统日期框",
+    "新增简体中文、繁體中文和 English 切换",
+    "更新检查改用 GitHub 公开发布页，Vercel 作为备用"
   ],
-  "publishedAt": "2026-08-20",
+  "publishedAt": "2026-08-22",
   "critical": false
 }
