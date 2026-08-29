@@ -1,23 +1,23 @@
 {
-  "latestVersion": "1.3.3",
-  "latestVersionCode": 7,
+  "latestVersion": "1.4.0",
+  "latestVersionCode": 8,
   "minimumVersionCode": 3,
-  "title": "把更新链路真正修稳",
+  "title": "把花出去的钱，也写进生活",
   "notes": [
-    "修复 CDN 分支别名缓存导致旧版本清单误判的问题",
-    "改用已实测能及时跟随官方仓库的稳定 CDN 地址",
-    "APK 同步进入官方仓库，由 CDN 直接分发",
-    "继续保留下载进度、SHA-256 校验与应用内安装"
+    "新增一级功能「生活小账」，快速记录支出与收入",
+    "支持月度预算、分类统计、结余与按日期整理",
+    "账目可以编辑和删除，并纳入本地 JSON 备份",
+    "完整支持深色模式、简体中文、繁體中文和 English"
   ],
-  "publishedAt": "2026-08-22",
+  "publishedAt": "2026-08-29",
   "critical": false,
   "downloadUrls": [
-    "https://cdn.jsdelivr.net/gh/Xwc18779517894/yuwen-official@v1.3.3/downloads/Yuwen-v1.3.3.apk",
-    "https://gcore.jsdelivr.net/gh/Xwc18779517894/yuwen-official@v1.3.3/downloads/Yuwen-v1.3.3.apk",
-    "https://fastly.jsdelivr.net/gh/Xwc18779517894/yuwen-official@v1.3.3/downloads/Yuwen-v1.3.3.apk",
-    "https://github.com/Xwc18779517894/yuwen-official/releases/download/v1.3.3/Yuwen-v1.3.3.apk",
-    "https://yuwen-life-journal.vercel.app/api/download?version=1.3.3"
+    "https://cdn.jsdelivr.net/gh/Xwc18779517894/yuwen-official@v1.4.0/downloads/Yuwen-v1.4.0.apk",
+    "https://gcore.jsdelivr.net/gh/Xwc18779517894/yuwen-official@v1.4.0/downloads/Yuwen-v1.4.0.apk",
+    "https://fastly.jsdelivr.net/gh/Xwc18779517894/yuwen-official@v1.4.0/downloads/Yuwen-v1.4.0.apk",
+    "https://github.com/Xwc18779517894/yuwen-official/releases/download/v1.4.0/Yuwen-v1.4.0.apk",
+    "https://yuwen-life-journal.vercel.app/api/download?version=1.4.0"
   ],
-  "sha256": "64da44d0f9825eb40692867b2c5241097ed2c9ef4356990a4b64f33db97e1095",
-  "apkSize": 3655925
+  "sha256": "69f9971c3c81117f1e686b0c89ec5ec607804898bde691cee9866eb79b7a8c8f",
+  "apkSize": 3666289
 }
